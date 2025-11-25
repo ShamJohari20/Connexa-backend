@@ -1,0 +1,27 @@
+spring:
+  application:
+    name: Connexa
+  datasource:
+    url: jdbc:mysql://localhost:3306/connexa?useSSL=false&serverTimezone=UTC
+    username: root
+    password: root
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+server:
+  port: 2025
+
+jwt:
+  secret: ConneXaFromShAm8830408783SHAMJOHARI
+  expiration: 86400000 # 1 day
+
+app:
+  frontend:
+    url: http://localhost:5173
+
+logging:
+  level:
+    root: INFO
+    com.connexa: DEBUG
